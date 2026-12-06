@@ -1,13 +1,13 @@
 # GUIA DE APRENDIZAJE N2 - Fundamentos de Programación
-**Autores: 
-**1. Lismy Sofia Romero Peña.
-**2. Julieth Nathalia Suarez Daza.
-**3. Braian Isaak Patarroyo de castro .
-**Programa de formación: Técnico en Procesamiento de Datos para Modelos de Inteligencia Artificial.
+*Autores: 
+*1. Lismy Sofia Romero Peña.
+*2. Julieth Nathalia Suarez Daza.
+*3. Braian Isaak Patarroyo de castro .
+*Programa de formación: Técnico en Procesamiento de Datos para Modelos de Inteligencia Artificial.
 Institución.
-**Institución: Servicio Nacional de Aprendizaje (SENA).
-**Trimestre: I.
-**Ficha_ 3602991
+*Institución: Servicio Nacional de Aprendizaje (SENA).
+*Trimestre: I.
+*Ficha_ 3602991
 ## DESCRIPCIÓN
 Este repositorio contiene el desarrollo de la Guía de Aprendizaje N°2 - Fundamentos de programación, correspondiente al primer trimestre del programa Técnico en Procesamiento de Datos para Modelos de Inteligencia Artificial del SENA.
 El trabajo tiene como propósito evidenciar los conocimientos adquiridos en fundamentos de programación mediante el análisis de un caso de estudio y el desarrollo de ejercicios prácticos utilizando Python en Google Colab.
